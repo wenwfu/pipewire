@@ -31,4 +31,4 @@ Environment=PIPEWIRE_RUNTIME_DIR=%t/pipewire
 
 [Install]
 Also=pipewire.socket pipewire-manager.socket
-WantedBy=default.target
+WantedBy=@PW_SYSTEM_WANTED_BY@
